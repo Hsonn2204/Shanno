@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Tiểu Mỉn</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<style>
+body{
+    margin:0;
+    background:#f3f3f3;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-family:'Patrick Hand', cursive;
+}
+
+.subline{
+    margin:20px 0;
+    font-size:20px;
+    color:#666;
+}
+
+.card{
+    width:420px;
+    background:#f8dede;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    position:relative;
+}
+
+.letter{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    border:6px solid #f3caca;
+    font-size:19px;
+    line-height:1.7;
+    white-space:pre-line;
+}
+
+.photo{
+    position:absolute;
+    bottom:-30px;
+    right:-30px;
+    width:160px;
+    transform:rotate(-7deg);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    border:6px solid white;
+    border-radius:8px;
+}
+
+.flower{
+    position:absolute;
+    bottom:15px;
+    left:15px;
+    font-size:45px;
+}
+
+.qr-section{
+    margin:70px 0 40px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="subline">
+💌 Quét QR để đọc điều đặc biệt dành cho em 💌
+</div>
+
+<div class="card">
+    <div class="letter">
+Dear Tiểu Mỉn,
+Happy Valentine’s Day 14/2.
+Hì hì… bất ngờ chưa nè?
+
+Anh không biết em có thích món quà nhỏ này không, nhưng đây là tất cả tấm lòng của anh. Có thể nó không quá hoàn hảo, nhưng là điều anh đã suy nghĩ và chuẩn bị bằng sự chân thành. Mong rằng em sẽ thích, và nếu được, hãy giữ nó như một kỷ niệm nhỏ giữa hai chúng ta.
+
+Anh chọn hoa hồng Sophia không phải vì nó là loài hoa kiêu sa nhất, mà vì vẻ đẹp của nó không đến ngay từ cái nhìn đầu tiên. Sophia cần thời gian để những lớp cánh mềm mại xếp tầng tầng lớp lớp ấy từ từ nở rộ, để lộ ra phần sâu nhất, đậm đà và nồng nàn nhất của mình.
+
+Giống như cách anh đang học cách chậm lại, kiên nhẫn hơn, để hiểu hết những tầng sâu trong tâm hồn em.
+
+Người ta nói hoa hồng Sophia tượng trưng cho sự vĩnh cửu và lòng trung thành. Còn với anh, bó hoa này chỉ có một ý nghĩa duy nhất: anh trân trọng sự dịu dàng pha lẫn nét kiên cường trong em – và cả những tâm tư em vẫn còn đang giữ kín.
+
+Không mong hoa giữ được lâu…
+Chỉ mong cảm xúc này ở lại vừa đủ sâu trong tim em.
+
+Và Tiểu Mỉn à…
+
+Đợi anh một chút nha.
+
+Nếu cuộc đời không dịu dàng với em, cho anh thêm chút thời gian nữa. Nhất định anh sẽ đối thật tốt với em, để những mệt mỏi, cô đơn, thiệt thòi và cay đắng em từng trải qua không còn quan trọng nữa.
+
+Đừng tủi thân nữa nhé. Đừng thức khuya quá. Và càng không được làm tổn hại đến sức khỏe của mình.
+
+Anh đến không chỉ với hoa, mà với cả sự nghiêm túc.
+
+Nếu em cho anh cơ hội, anh muốn là người ở bên em lâu dài — không phải chỉ trong một ngày hôm nay, mà trong cả những ngày sau đó.
+
+Thương em.
+    </div>
+
+    <img src="https://i.postimg.cc/76qjTwtg/Tieu-Min.jpg" class="photo">
+    <div class="flower">🌸</div>
+</div>
+
+<div class="qr-section">
+    <h3>QR Code để mở trên điện thoại</h3>
+    <div id="qrcode"></div>
+</div>
+
+<script>
+new QRCode(document.getElementById("qrcode"), {
+    text: "https://YOUR-LINK.vercel.app", 
+    width: 180,
+    height: 180
+});
+</script>
+
+</body>
+</html>
